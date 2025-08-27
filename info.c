@@ -11,7 +11,7 @@ int main() {
 
     printf("Digite o seu nome completo: ");
     getchar();
-    fgets(nome, sizeof(nome), stdin);
+    scanf("%[^\n]", nome);
 
     printf("Digite a sua matricula: ");
     scanf("%s", matricula);
@@ -19,7 +19,7 @@ int main() {
     printf("Digite a sua altura (em metros): ");
     scanf("%f", &altura);
 
-    printf("Digite a sua massa corporal (em kg): ");
+    printf("Digite a sua massa corporal aqui (em kg): ");
     scanf("%f", &massa);
 
 
